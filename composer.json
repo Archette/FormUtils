@@ -3,12 +3,6 @@
     "description": "Form utils for nette framework",
     "type": "library",
     "license": "MIT",
-    "authors": [
-        {
-            "name": "Rixafy",
-            "email": "rixafy@gmail.com"
-        }
-    ],
     "minimum-stability": "stable",
     "require-dev": {
         "nette/forms": ">=3.0",
